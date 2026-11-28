@@ -33,7 +33,7 @@
       "https://en.onepiece-cardgame.com/products/ts03.html"
     ],
     "item_count": 12,
-    "checked_at": 1795890056.1459408,
+    "checked_at": 1795909657.4590123,
     "notified_at": 1795094367.2371
   },
   "LA Sports Cards (Burbank/Glendale) - new One Piece listings": {
@@ -61,7 +61,7 @@
       "https://lasportscards.com/products/12099"
     ],
     "item_count": 20,
-    "checked_at": 1795890056.3941727,
+    "checked_at": 1795909658.042439,
     "notified_at": 0
   },
   "LA Sports Cards (Burbank/Glendale) - new Japanese One Piece listings": {
@@ -74,7 +74,7 @@
       "https://lasportscards.com/products/one-piece-the-new-emperor-japanese-booster-pack-op-09"
     ],
     "item_count": 5,
-    "checked_at": 1795890056.6240048,
+    "checked_at": 1795909658.5973716,
     "notified_at": 0
   },
   "Premium Bandai US - featured One Piece items": {
@@ -87,7 +87,7 @@
       "https://p-bandai.com/us/item/N2747766001001"
     ],
     "item_count": 5,
-    "checked_at": 1795890056.7957602,
+    "checked_at": 1795909659.289291,
     "notified_at": 0
   },
   "Premium Bandai Singapore - featured One Piece items": {
@@ -100,7 +100,7 @@
       "https://p-bandai.com/sg/item/N2747766001001"
     ],
     "item_count": 5,
-    "checked_at": 1795890056.9510112,
+    "checked_at": 1795909659.7194052,
     "notified_at": 0
   },
   "Hot Topic - new One Piece card listings": {
@@ -123,7 +123,7 @@
       "https://www.hottopic.com/product/top-trumps-specials-one-piece-card-game/36454921.html"
     ],
     "item_count": 12,
-    "checked_at": 1795890057.636541,
+    "checked_at": 1795909660.0635927,
     "notified_at": 1795274179.0821724
   },
   "Best Buy - new One Piece TCG products (official API, needs BESTBUY_API_KEY secret)": {
@@ -211,6 +211,7 @@
       "https://lasportscards.com/products/pokemon-delta-reign-booster-pack-me06-1",
       "https://lasportscards.com/products/pokemon-delta-reign-elite-trainer-box-me06",
       "https://lasportscards.com/products/pokemon-delta-reign-single-pack-blister-spritzee-me06",
+      "https://lasportscards.com/products/pokemon-delta-reign-sleeved-booster-pack-me06",
       "https://lasportscards.com/products/pokemon-evolving-powers-premium-collection-target-exclusive",
       "https://lasportscards.com/products/pokemon-ex-power-trio-tin-blastoise-ex-xy-furious-fists",
       "https://lasportscards.com/products/pokemon-first-partner-illustration-collection-series-1",
@@ -273,8 +274,8 @@
       "https://lasportscards.com/products/trick-or-trade-booster-bundle-2024-mini-booster-pack-trick-or-trade-booster-bundle-2024-ttbb24"
     ],
     "item_count": 50,
-    "checked_at": 1795890058.357802,
-    "notified_at": 1795746530.252467
+    "checked_at": 1795909661.1602557,
+    "notified_at": 1795909661.1602557
   },
   "Hot Topic - new Pokemon card listings": {
     "status": "watching",
@@ -287,8 +288,8 @@
       "https://www.hottopic.com/product/pokemon-cardquest-mystery-booster-pack-toploader-set-hot-topic-exclusive/34919296.html",
       "https://www.hottopic.com/product/presstine-pokemon-pressti-trading-card-pack/37141861.html"
     ],
-    "item_count": 3,
-    "checked_at": 1795890058.9545507,
+    "item_count": 4,
+    "checked_at": 1795909662.0029304,
     "notified_at": 1795274180.5403988
   },
   "Newegg - new Pokemon TCG listings": {
@@ -315,7 +316,7 @@
       "https://www.boxlunch.com/product/one-piece-paramount-war-card-game-booster-pack/20474385.html"
     ],
     "item_count": 1,
-    "checked_at": 1795890059.3038583,
+    "checked_at": 1795909662.3933027,
     "notified_at": 1793428146.2860615
   },
   "BoxLunch - new Pokemon card listings": {
@@ -342,7 +343,7 @@
       "https://www.boxlunch.com/product/pokemon-trading-card-game-scarlet-violet-destined-rivals-booster-pack/37041416.html"
     ],
     "item_count": 1,
-    "checked_at": 1795890060.259456,
+    "checked_at": 1795909662.6461537,
     "notified_at": 1795044392.2069566
   }
 }
