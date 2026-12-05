@@ -33,7 +33,7 @@
       "https://en.onepiece-cardgame.com/products/ts03.html"
     ],
     "item_count": 12,
-    "checked_at": 1796455885.1751878,
+    "checked_at": 1796488289.9111297,
     "notified_at": 1795094367.2371
   },
   "LA Sports Cards (Burbank/Glendale) - new One Piece listings": {
@@ -61,7 +61,7 @@
       "https://lasportscards.com/products/12099"
     ],
     "item_count": 20,
-    "checked_at": 1796455885.5268395,
+    "checked_at": 1796488290.1374881,
     "notified_at": 0
   },
   "LA Sports Cards (Burbank/Glendale) - new Japanese One Piece listings": {
@@ -74,7 +74,7 @@
       "https://lasportscards.com/products/one-piece-the-new-emperor-japanese-booster-pack-op-09"
     ],
     "item_count": 5,
-    "checked_at": 1796455886.0896056,
+    "checked_at": 1796488290.3907516,
     "notified_at": 0
   },
   "Premium Bandai US - featured One Piece items": {
@@ -87,7 +87,7 @@
       "https://p-bandai.com/us/item/N2747766001001"
     ],
     "item_count": 5,
-    "checked_at": 1796455886.3550122,
+    "checked_at": 1796488290.6296835,
     "notified_at": 0
   },
   "Premium Bandai Singapore - featured One Piece items": {
@@ -100,7 +100,7 @@
       "https://p-bandai.com/sg/item/N2747766001001"
     ],
     "item_count": 5,
-    "checked_at": 1796455886.713822,
+    "checked_at": 1796488291.025271,
     "notified_at": 0
   },
   "Hot Topic - new One Piece card listings": {
@@ -123,8 +123,8 @@
       "https://www.hottopic.com/product/presstine-one-piece-card-game-presti-pack/37141857.html",
       "https://www.hottopic.com/product/top-trumps-specials-one-piece-card-game/36454921.html"
     ],
-    "item_count": 12,
-    "checked_at": 1796455887.033792,
+    "item_count": 13,
+    "checked_at": 1796488291.2971115,
     "notified_at": 1796085224.352865
   },
   "Best Buy - new One Piece TCG products (official API, needs BESTBUY_API_KEY secret)": {
@@ -162,8 +162,10 @@
       "https://lasportscards.com/products/mega-charizard-x-ex-ultra-premium-collection",
       "https://lasportscards.com/products/nihil-zero-booster-box",
       "https://lasportscards.com/products/pokemon-151-poster-collection-sv03-5",
+      "https://lasportscards.com/products/pokemon-30th-celebration-binder-collection-me05-5",
       "https://lasportscards.com/products/pokemon-30th-celebration-booster-bundle-me05-5",
       "https://lasportscards.com/products/pokemon-30th-celebration-elite-trainer-box-me05-5",
+      "https://lasportscards.com/products/pokemon-30th-celebration-ex-tin-me05-5",
       "https://lasportscards.com/products/pokemon-30th-celebration-figure-collection-mew-me05-5",
       "https://lasportscards.com/products/pokemon-30th-celebration-greninja-ex-box-me05-5",
       "https://lasportscards.com/products/pokemon-30th-celebration-knock-out-collection-me05-5",
@@ -238,6 +240,10 @@
       "https://lasportscards.com/products/pokemon-jolteon-vmax-premium-collection",
       "https://lasportscards.com/products/pokemon-league-battle-deck-reshiram-charizard-gx",
       "https://lasportscards.com/products/pokemon-lumiose-city-mini-tin",
+      "https://lasportscards.com/products/pokemon-mega-forces-tin-mega-darkrai-ex",
+      "https://lasportscards.com/products/pokemon-mega-forces-tin-mega-dragonite-ex",
+      "https://lasportscards.com/products/pokemon-mega-forces-tin-mega-zeraora-ex",
+      "https://lasportscards.com/products/pokemon-mega-greninja-ex-league-battle-deck",
       "https://lasportscards.com/products/pokemon-mega-greninja-ex-premium-collection-box",
       "https://lasportscards.com/products/pokemon-mega-moonlit-tin-mega-clefable-ex",
       "https://lasportscards.com/products/pokemon-mega-ninja-spinner-m4f-chinese",
@@ -276,8 +282,8 @@
       "https://lasportscards.com/products/trick-or-trade-booster-bundle-2024-mini-booster-pack-trick-or-trade-booster-bundle-2024-ttbb24"
     ],
     "item_count": 50,
-    "checked_at": 1796455887.6892827,
-    "notified_at": 1796429283.423848
+    "checked_at": 1796488292.0241907,
+    "notified_at": 1796488292.0241907
   },
   "Hot Topic - new Pokemon card listings": {
     "status": "watching",
@@ -290,8 +296,8 @@
       "https://www.hottopic.com/product/pokemon-cardquest-mystery-booster-pack-toploader-set-hot-topic-exclusive/34919296.html",
       "https://www.hottopic.com/product/presstine-pokemon-pressti-trading-card-pack/37141861.html"
     ],
-    "item_count": 2,
-    "checked_at": 1796455888.207257,
+    "item_count": 4,
+    "checked_at": 1796488292.803206,
     "notified_at": 1795274180.5403988
   },
   "Newegg - new Pokemon TCG listings": {
@@ -318,12 +324,13 @@
       "https://www.boxlunch.com/product/one-piece-paramount-war-card-game-booster-pack/20474385.html"
     ],
     "item_count": 1,
-    "checked_at": 1796455888.5281444,
+    "checked_at": 1796488293.1617105,
     "notified_at": 1793428146.2860615
   },
   "BoxLunch - new Pokemon card listings": {
     "status": "watching",
     "seen": [
+      "https://www.boxlunch.com/product/pokemon-trading-card-game-30th-anniversary-figure-box/37295170.html",
       "https://www.boxlunch.com/product/pokemon-trading-card-game-30th-celebration-greninja-ex-box/37032780.html",
       "https://www.boxlunch.com/product/pokemon-trading-card-game-30th-celebration-mini-tins/37090060.html",
       "https://www.boxlunch.com/product/pokemon-trading-card-game-booster-pack/37041416.html",
@@ -344,8 +351,8 @@
       "https://www.boxlunch.com/product/pokemon-trading-card-game-mega-nihil-zero-booster-pack/37232513.html",
       "https://www.boxlunch.com/product/pokemon-trading-card-game-scarlet-violet-destined-rivals-booster-pack/37041416.html"
     ],
-    "item_count": 0,
-    "checked_at": 1796455889.3004813,
-    "notified_at": 1795044392.2069566
+    "item_count": 1,
+    "checked_at": 1796488293.928195,
+    "notified_at": 1796488293.928195
   }
 }
